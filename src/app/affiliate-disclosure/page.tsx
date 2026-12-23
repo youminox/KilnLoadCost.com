@@ -31,8 +31,7 @@ export default function AffiliateDisclosurePage() {
           When you click a product recommendation link on {SITE_DOMAIN} and complete a qualifying
           purchase on Amazon, we may receive a small commission at zero additional cost to you.
           Product prices and availability are subject to change on Amazon at any time. All outgoing
-          affiliate links are clearly marked with <code>rel=&quot;nofollow sponsored&quot;</code> in
-          accordance with search engine guidelines and FTC disclosure standards.
+          affiliate links are clearly disclosed in accordance with FTC disclosure standards.
         </p>
       </div>
     </div>
