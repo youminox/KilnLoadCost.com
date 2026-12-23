@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CLUSTERS, LEGAL_EMAIL, LEGAL_LOCATION, LEGAL_OWNER, SITE_DOMAIN } from "@/lib/site";
+import { CLUSTERS, LEGAL_EMAIL, SITE_DOMAIN } from "@/lib/site";
 
 export default function Footer() {
   const transactionalClusters = CLUSTERS.filter((c) => c.type === "transactional");
@@ -16,7 +16,14 @@ export default function Footer() {
               kiln furniture comparisons for potters and small workshops.
             </p>
             <p className="mt-4 text-xs text-[#a8a29e]">
-              Operated by <strong className="text-white">{LEGAL_OWNER}</strong> ({LEGAL_LOCATION}).
+              This website is owned by{" "}
+              <Link
+                href="/carlos-eden-lingan-borja/"
+                className="font-semibold text-white underline underline-offset-2 hover:text-[#fb923c]"
+              >
+                CARLOS EDEN LINGAN BORJA
+              </Link>
+              .
               <br />
               Contact:{" "}
               <a href={`mailto:${LEGAL_EMAIL}`} className="underline hover:text-white">
@@ -78,7 +85,7 @@ export default function Footer() {
 
         <div className="mt-10 border-t border-[#292524] pt-6 text-xs text-[#a8a29e] flex flex-wrap items-center justify-between gap-3">
           <p>
-            © {new Date().getFullYear()} {SITE_DOMAIN} — {LEGAL_OWNER}. All rights reserved.
+            © {new Date().getFullYear()} {SITE_DOMAIN}. All rights reserved.
           </p>
           <p>
             As an Amazon Associate, {SITE_DOMAIN} earns from qualifying purchases.
