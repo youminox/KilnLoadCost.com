@@ -8,6 +8,7 @@ import SmoothScroll from "@/components/SmoothScroll";
 import ClientEffects from "@/components/ClientEffects";
 import KilnChatWidget from "@/components/KilnChatWidget";
 import { ADSENSE_CLIENT, SITE_DOMAIN, SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/site";
+import AmazonClickTracker from "./AmazonClickTracker";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -76,6 +77,7 @@ export default function RootLayout({
         <main className="flex-1">{children}</main>
         <Footer />
         <KilnChatWidget />
+              <AmazonClickTracker />
       </body>
     </html>
   );
